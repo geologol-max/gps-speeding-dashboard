@@ -1,0 +1,5 @@
+{
+  "name": "GPS Speeding Dashboard",
+  "description": "Dashboard para el análisis de excesos de velocidad a partir de datos GPS importados desde Excel.",
+  "requestFramePermissions": []
+}
